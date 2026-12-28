@@ -28,8 +28,3 @@ Python, LangGraph, Google Gemini, Streamlit, SQLite, Pydantic
 
 In this demo the approved email is saved in the `outbox/` folder, not actually sent.
 
-## Team contribution
-| Member | Part |
-|---|---|
-| Member 1 | State and schemas, AI agents and prompts, project setup |
-| Member 2 | Supervisor graph, human approval, checkpointing, Streamlit UI |
