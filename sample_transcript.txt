@@ -1,0 +1,18 @@
+Meeting: Student Portal App - Weekly Review
+Date: 26 December 2026
+Attendees: Ali (Project Manager), Sara (Developer), Bilal (Tester), Hina (Designer)
+
+Ali: Let's review the progress of the student portal. Sara, how is development going?
+Sara: Login and attendance modules are complete. The fee module is still pending.
+Ali: When can you finish it?
+Sara: I will complete the fee module by 5 January 2027.
+Bilal: I tested the login page and found two bugs in password reset.
+Sara: I will fix those bugs by 30 December.
+Bilal: After that, I will test all modules and share a test report by 10 January.
+Hina: Students may find the dashboard confusing. I suggest a simpler design.
+Ali: Agreed. We will use the simple dashboard design. Hina, please share it by 2 January.
+Hina: Sure.
+Ali: We also decided to move the launch from 10 January to 20 January 2027.
+Sara: Someone should also prepare a user guide.
+Ali: I will prepare the user guide. I will confirm the date later.
+Ali: Next meeting is on 3 January. Thank you, everyone.
