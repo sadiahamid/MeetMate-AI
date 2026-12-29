@@ -26,9 +26,7 @@ Python, LangGraph, Google Gemini, Streamlit, SQLite, Pydantic
 3. `streamlit run app.py`
 4. Upload `sample_transcript.txt`
 
-<<<<<<< HEAD
-In this demo the approved email is saved in the `outbox/` folder, not actually sent.
-=======
+
 In this demo the approved email is saved in the `outbox/` folder, not actually sent.
 
->>>>>>> 002e3d24d7a746ce5aea4423586766eddb31fc85
+
